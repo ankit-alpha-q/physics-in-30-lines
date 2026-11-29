@@ -14,5 +14,6 @@ Tiny JavaScript sketches from the MahaDev YouTube channel's *Physics in 30 Lines
 | 8 | A perfect figure-eight orbit, then chaos | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/three-body/) | [three-body.js](./three-body/three-body.js) |
 |  | A ball, a spinning ring with a gap, and 4 seconds | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-escape/) | [escape.js](./g-escape/escape.js) |
 |  | Every bounce spawns a new ball | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-spawn/) | [spawn.js](./g-spawn/spawn.js) |
+|  | A ball that gets bigger every time it bounces | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-grow/) | [grow.js](./g-grow/grow.js) |
 
 MIT licensed.
