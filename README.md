@@ -21,5 +21,6 @@ Tiny JavaScript sketches from the MahaDev YouTube channel's *Physics in 30 Lines
 |  | Every ball that escapes adds two more | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-escape2/) | [escape2.js](./g-escape2/escape2.js) |
 |  | A shrinking ring, a spinning gap, one ball | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-shrink/) | [shrink.js](./g-shrink/shrink.js) |
 |  | Four shapes, one box, every hit hurts | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-shapes/) | [shapes.js](./g-shapes/shapes.js) |
+|  | Four balls race down a board of pegs | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-plinko/) | [plinko.js](./g-plinko/plinko.js) |
 
 MIT licensed.
