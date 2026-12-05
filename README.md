@@ -18,5 +18,6 @@ Tiny JavaScript sketches from the MahaDev YouTube channel's *Physics in 30 Lines
 |  | Four balls, one spinning ring, one gap | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-race/) | [race.js](./g-race/race.js) |
 |  | Balls, 10 spinning rings, and one gap in each | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-rings/) | [rings.js](./g-rings/rings.js) |
 |  | Every bounce plays the next note of a song | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-song/) | [song.js](./g-song/song.js) |
+|  | Every ball that escapes adds two more | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-escape2/) | [escape2.js](./g-escape2/escape2.js) |
 
 MIT licensed.
