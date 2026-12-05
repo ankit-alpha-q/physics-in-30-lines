@@ -26,5 +26,6 @@ Tiny JavaScript sketches from the MahaDev YouTube channel's *Physics in 30 Lines
 |  | A ball that paints everything it touches | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-paint/) | [paint.js](./g-paint/paint.js) |
 |  | Seven spinning squares, one gap in each | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-squares/) | [squares.js](./g-squares/squares.js) |
 |  | When they collide, the faster ball steals size | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-duel/) | [duel.js](./g-duel/duel.js) |
+|  | 1,000 particles orbit a black hole that grows with every bite | [live](https://ankit-alpha-q.github.io/physics-in-30-lines/g-blackhole/) | [blackhole.js](./g-blackhole/blackhole.js) |
 
 MIT licensed.
